@@ -1,0 +1,73 @@
+### git worktree list
+C:/Users/USER/Desktop/ticketrush-final-exercise 4201b29 [main]
+C:/Users/USER/Desktop/early-access              3d2c0dc [feature/early-access]
+C:/Users/USER/Desktop/hotfix-date               754ff1f [hotfix/concert-date]
+C:/Users/USER/Desktop/hotfix-price              cf2dd07 [hotfix/price]
+C:/Users/USER/Desktop/hotfix-secret             27cdf82 [hotfix/remove-api-key]
+C:/Users/USER/Desktop/noa-refund                a6db426 [review/noa-refund]
+C:/Users/USER/Desktop/waitlist                  d9114cf [feature/waitlist]
+
+### git branch -a -vv
++ feature/early-access      3d2c0dc (C:/Users/USER/Desktop/early-access) Raise club member ticket limit from 4 to 6
++ feature/waitlist          d9114cf (C:/Users/USER/Desktop/waitlist) Add joinWaitlist with email normalization and validation
++ hotfix/concert-date       754ff1f (C:/Users/USER/Desktop/hotfix-date) fix: correct concert date in events.js
++ hotfix/price              cf2dd07 (C:/Users/USER/Desktop/hotfix-price) Revert "perf: faster price formatting"
++ hotfix/remove-api-key     27cdf82 (C:/Users/USER/Desktop/hotfix-secret) Stop tracking js/config.js with payment API key, add config.example.js
+* main                      4201b29 [origin/main: ahead 15] Merge branch 'feature/waitlist'
++ review/noa-refund         a6db426 (C:/Users/USER/Desktop/noa-refund) Add code review for noa/refund: refund includes service fee, branch behind main
+  remotes/origin/HEAD       -> origin/main
+  remotes/origin/dana/promo 7ba2094 test: add student discount tests
+  remotes/origin/main       155473a Restore exercise state: undo student revert of "perf: faster price formatting"
+  remotes/origin/noa/refund e50109b test: refund tests
+  remotes/origin/ruth/fixes 0059fff wip: try new fonts
+
+### git log --graph --oneline --all -n 80
+*   4201b29 (HEAD -> main, tag: v1.1) Merge branch 'feature/waitlist'
+|\  
+| * d9114cf (feature/waitlist) Add joinWaitlist with email normalization and validation
+* |   3d800d2 Merge branch 'feature/early-access'
+|\ \  
+| * | 3d2c0dc (feature/early-access) Raise club member ticket limit from 4 to 6
+| * | 849f8b8 Update student tests to final calcTotal(qty, isMember, isStudent) signature
+| * |   51d3a98 Merge remote-tracking branch 'origin/dana/promo' into feature/early-access
+| |\ \  
+| | * | 7ba2094 (origin/dana/promo) test: add student discount tests
+| | * | 6738be0 feat: student discount (15%)
+| * | |   8ae0100 Merge branch 'main' into feature/early-access
+| |\ \ \  
+| | | |/  
+| | |/|   
+| * | | c7c9bb5 Return null from calcTotal for invalid quantity
+| * | | 492cc75 Apply 20% member discount on ticket price in calcTotal
+| * | | d199fe9 Add member ticket limit to maxTickets
+| | |/  
+| |/|   
+* | | 27cdf82 (hotfix/remove-api-key) Stop tracking js/config.js with payment API key, add config.example.js
+* | | 754ff1f (hotfix/concert-date) fix: correct concert date in events.js
+| |/  
+|/|   
+* | cf2dd07 (hotfix/price) Revert "perf: faster price formatting"
+|/  
+| * a6db426 (review/noa-refund) Add code review for noa/refund: refund includes service fee, branch behind main
+| * e50109b (origin/noa/refund) test: refund tests
+| * 26772aa feat: refund calculation for cancelled orders
+|/  
+| * 0059fff (origin/ruth/fixes) wip: try new fonts
+| * 2faf6d7 debug: dump state to console
+| * 9198b92 WIP: try removing ticket limits
+| * 0bbfd13 fix: correct concert date in events.js
+| * 1bf9384 WIP: new checkout flow (do not merge)
+|/  
+* 155473a (origin/main, origin/HEAD) Restore exercise state: undo student revert of "perf: faster price formatting"
+* 3b12a93 Revert "perf: faster price formatting"
+* 6e5b25d feat: friendlier message for empty quantity
+* 9119fe2 fix: typo in hero heading
+* a61f4ad feat: add footer with links
+* 73924c4 perf: faster price formatting
+* 03bd4dd docs: update artist lineup text
+* c44fbf8 feat: add early-access promo banner
+* 62f48b5 feat: purchase page UI
+* f4c58bc feat: payment provider config
+* 2cc7e97 feat: event details data
+* 8a944f6 feat: ticket price calculation with tests
+* ed1b1e9 Initial commit: project skeleton and exercise tooling
