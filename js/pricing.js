@@ -9,6 +9,9 @@ function maxTickets(isMember = false) {
 }
 
 function calcTotal(qty, isMember = false) {
+  if (qty < 1 || qty > maxTickets(isMember)) {
+    return null;
+  }
   const ticketPrice = isMember
     ? TICKET_PRICE * (100 - MEMBER_DISCOUNT_PERCENT) / 100
     : TICKET_PRICE;
